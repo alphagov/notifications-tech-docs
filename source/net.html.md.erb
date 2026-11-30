@@ -1246,7 +1246,11 @@ If the request is not successful, the client returns a `Notify.Exceptions.Notify
 
 ## Get received text messages
 
-This API call returns one page of up to 250 received text messages. You can get either the most recent messages, or get older messages by specifying a particular notification ID in the `olderThanId` argument.
+This API call returns one page of up to 250 received text messages.
+
+Use a live key to receive text messages. Team and test keys cannot be used to receive text messages.
+
+You can get either the most recent messages, or get older messages by specifying a particular notification ID in the `olderThanId` argument.
 
 You can only get the data for messages that are 7 days old or newer.
 

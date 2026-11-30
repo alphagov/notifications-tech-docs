@@ -1334,7 +1334,11 @@ If the request is not successful, the promise fails with an `err`. To learn more
 
 ## Get received text messages
 
-This API call returns one page of up to 250 received text messages. You can get either the most recent messages, or get older messages by specifying a particular notification ID in the [`olderThan`](#get-a-page-of-received-text-messages-arguments-olderthan-optional) argument.
+This API call returns one page of up to 250 received text messages.
+
+Use a live key to receive text messages. Team and test keys cannot be used to receive text messages.
+
+You can get either the most recent messages, or get older messages by specifying a particular notification ID in the [`olderThan`](#get-a-page-of-received-text-messages-arguments-olderthan-optional) argument.
 
 You can only get messages that are 7 days old or newer.
 
