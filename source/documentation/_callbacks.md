@@ -21,13 +21,21 @@ To do this:
 
 ### Retry callbacks
 
-If Notify sends a `POST` request to your service, but the request fails then we will retry.
+Notify retries callback requests if:
+
+- there is a non-HTTP request error, such as a connection error or timeout
+- your service returns HTTP `429`
+- your service returns a `5XX` status code
+
+Notify does not retry other `4XX` responses.
 
 We will retry every 5 minutes, up to a maximum of 5 times.
 
 ### Delivery receipts
 
 When you send an email or text message, Notify will send a receipt to your callback URL with the status of the message. This is an automated method to get the status of messages.
+
+Delivery receipt callbacks are configured for your Notify service, not for individual API keys. Test and live API keys in the same service share the callback URL and bearer token.
 
 This functionality works with test API keys, but does not work with smoke testing phone numbers or email addresses.
 
